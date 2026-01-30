@@ -1,19 +1,15 @@
 package main
-
 import (
-    "bufio"
-    "fmt"
-    "os"
-    "strings"
+	"fmt"
+	"bufio"
+	"os"
+	"strings"
 )
 func main() {
-	scanner := bufio.NewScanner(os.Stdin)
+
+	scanner := byfio.Scanner(os.Stdin) //переменная scanner хранит в себе созданную "читалку" 
 	fmt.Println("Enter namespace")
-	scanner.Scan()
+	scanner.Scan //прочитал и сохранил внутри переменной scanner
+	text := scanner.Text() // достал сохраненное из scanner переменной
 
-	bublik := scanner.Text()
-
-	clean := strings.TrimSpace(bublik)
-	fmt.Print("Ebatorya", clean)
-	
 }
